@@ -37,13 +37,6 @@
 * [Goorsha](https://www.goorshadurham.com) - Ethiopian
 
 ***
-**Breweries and Distilleries** 
-* [Fullstream Brewery](https://www.fullsteam.ag/)
-* [Bull City Burger and Brewery](http://www.bullcityburgerandbrewery.com/) 
-* [Beer Durham](http://beerdurham.com/) 
-* [Ponysaurus Brewery](http://ponysaurusbrewing.com/) 
-
-***
 **Dessert**
 * [The Parlour](https://theparlour.co/)
 * [Locopops](http://www.ilovelocopops.com/) 
@@ -63,8 +56,13 @@
 * [Sage Vegetarian Cafe](http://places.singleplatform.com/sage-cafe/menu) - Vegetarian dishes based on Persian influences and other world cuisines. 
 
 ***
+**Breweries and Distilleries** 
+* [Fullstream Brewery](https://www.fullsteam.ag/)
+* [Bull City Burger and Brewery](http://www.bullcityburgerandbrewery.com/) 
+* [Beer Durham](http://beerdurham.com/) 
+* [Ponysaurus Brewery](http://ponysaurusbrewing.com/) 
 
-
+***
 **Drinks** 
 * [Bar Virgile ](http://www.barvirgile.com/menu/) 
 * [Gonza Tacos and Tequila](http://www.gonzatacosytequila.com/) 
