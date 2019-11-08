@@ -20,3 +20,10 @@ Copy this template to the proposals section below to propose a talk...
 
 ## Proposals
 
+### Clojure at the Shell: Graal & Command-Line Tooling
+
+* **Hosted by:** Jason Felice (@eraserhd)
+* **Description:** If you are the sort that thinks Eclipse isn't an IDE, because _Unix_ is an IDE, come along and chat.  We'll circle up and talk about the tools we have and need at the command-line, how they work and don't, and what to do about it.  Perhaps some five-minute demos.
+* **AV Neeeds:** Just something everyone can see
+* **Interest:** 
+
