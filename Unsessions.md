@@ -27,3 +27,26 @@ Copy this template to the proposals section below to propose a talk...
 * **AV Neeeds:** Just something everyone can see
 * **Interest:** 
 
+### Zippers and Lenses and Postwalk, Oh My!  Processing Tree-like Data with Tupelo Forest
+
+* **Hosted by:** Alan Thompson
+* **Description:**   Have you ever had to analyse, process, or manipulae tree-like of data structures such as Hiccup, HTML, XML, or ASTs?  If so, then the [Tupelo Forest](https://github.com/cloojure/tupelo/blob/master/docs/forest.adoc) library is for you!  Forest allows you to:
+
+  * Easily search for tree nodes based on the path from the tree root
+
+  * Search for tree nodes based on content
+
+  * Limit a search to nodes in an arbitrary sub-tree
+
+  * Find parents and siblings of a node found in a search
+
+  * Chain searches together, so that nodes found in one search are used to limit the scope of sub-searches
+
+  In addition, tupelo.forest allows you to update the tree by adding, changing, or deleting nodes. Since tupelo.forest allows one to easily find parent and/or sibling nodes, this is a powerful feature missing in most other tree-processing libraries.
+
+  Outline:  We will review what Tupelo Forest is and how it works with several example problems that are hard to solve with existing tools.  We could also do some live coding with audience-suggested problems.
+
+* **AV Neeeds:**  Yes!
+* **Interest (add your name here!): **
+
+
