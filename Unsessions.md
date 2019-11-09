@@ -25,7 +25,7 @@ Copy this template to the proposals section below to propose a talk...
 * **Hosted by:** Jason Felice (@eraserhd)
 * **Description:** If you are the sort that thinks Eclipse isn't an IDE, because _Unix_ is an IDE, come along and chat.  We'll circle up and talk about the tools we have and need at the command-line, how they work and don't, and what to do about it.  Perhaps some five-minute demos.
 * **AV Neeeds:** Just something everyone can see
-* **Interest:** 
+* **Interest:** Kim Kinnear
 
 ### Zippers and Lenses and Postwalk, Oh My!  Processing Tree-like Data with Tupelo Forest
 
@@ -44,6 +44,15 @@ Copy this template to the proposals section below to propose a talk...
   **Outline:**  We will review the Tupelo Forest library and how it works with several example problems that are hard to solve with existing tools.  We could also do some live coding with audience-suggested problems.
 
 * **AV Neeeds:**  Projector/Screen
-* **Interest (add your name here!): **
+* **Interest (add your name here!):** Kim Kinnear
 
+
+### Formatting Clojure(script) source and data with zprint
+
+* **Hosted by:** Kim Kinnear
+* **Description:** I will briefly describe two new capabilities in [zprint](https://github.com/kkinnear/zprint) (a "pretty-printer" for Clojure(script) source and objects) that resulted from conversations at the 2018 Conj and in several community forums: "**respect-newlines**" and "**indent-only**".  My hope is to also gather input for additional capabilities that people would like to see in a source (and object) formatter. If there is interest, I can also demonstrate some useful and little known ways to use zprint to format your data structures at the REPL as well as your source. 
+
+  It would be great to have an interactive discussion on what you would like to see in a source formatter, as well as have people ask questions about how to use zprint to do source formatting.
+* **AV Neeeds:** Projector/Screen
+* **Interest (add your name here!):** 
 
