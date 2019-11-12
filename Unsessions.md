@@ -52,7 +52,14 @@ Copy this template to the proposals section below to propose a talk...
 * **Hosted by:** Kim Kinnear
 * **Description:** I will briefly describe two new capabilities in [zprint](https://github.com/kkinnear/zprint) (a "pretty-printer" for Clojure(script) source and objects) that resulted from conversations at the 2018 Conj and in several community forums: "**respect-newlines**" and "**indent-only**".  My hope is to also gather input for additional capabilities that people would like to see in a source (and object) formatter. If there is interest, I can also demonstrate some useful and little known ways to use zprint to format your data structures at the REPL as well as your source. 
 
+
   It would be great to have an interactive discussion on what you would like to see in a source formatter, as well as have people ask questions about how to use zprint to do source formatting.
 * **AV Neeeds:** Projector/Screen
 * **Interest (add your name here!):** 
 
+### Contract based micro services interaction verification with Clojure
+
+* **Hosted by:** Rui Hayashi
+* **Description:** I will share a little bit of the story of how and why Nubank evolved their micro service interaction verification strategy from end to end tests to a contract based one. After that I will show how we leveraged the endpoint metadata already existent on services to build the contract solution using Clojure, Plumatic Schema and Generative Testing. We will end with questions, discussion on pros and cons of the solution, and hearing the other participants experience with the problem.
+* **AV Needs:** Projector/Screen
+* **Interest (add your name here):**
