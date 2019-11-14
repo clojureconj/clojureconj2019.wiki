@@ -25,7 +25,7 @@ Copy this template to the proposals section below to propose a talk...
 * **Hosted by:** Jason Felice (@eraserhd)
 * **Description:** If you are the sort that thinks Eclipse isn't an IDE, because _Unix_ is an IDE, come along and chat.  We'll circle up and talk about the tools we have and need at the command-line, how they work and don't, and what to do about it.  Perhaps some five-minute demos.
 * **AV Neeeds:** Just something everyone can see
-* **Interest:** Kim Kinnear, Rui Hayashi, Aaron Brooks
+* **Interest:** Kim Kinnear, Rui Hayashi, Aaron Brooks, Paula Gearon
 
 ### Zippers and Lenses and Postwalk, Oh My!  Processing Tree-like Data with Tupelo Forest
 
@@ -44,7 +44,7 @@ Copy this template to the proposals section below to propose a talk...
   **Outline:**  We will review the Tupelo Forest library and how it works with several example problems that are hard to solve with existing tools.  We could also do some live coding with audience-suggested problems.
 
 * **AV Neeeds:**  Projector/Screen
-* **Interest (add your name here!):** Kim Kinnear, Rui Hayashi
+* **Interest (add your name here!):** Kim Kinnear, Rui Hayashi, Paula Gearon
 
 
 ### Formatting Clojure(script) source and data with zprint
