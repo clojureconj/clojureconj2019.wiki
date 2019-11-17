@@ -63,3 +63,9 @@ Copy this template to the proposals section below to propose a talk...
 * **Description:** I will share a little bit of the story of how and why Nubank evolved their micro service interaction verification strategy from end to end tests to a contract based one. After that I will show how we leveraged the endpoint metadata already existent on services to build the contract solution using Clojure, Plumatic Schema and Generative Testing. We will end with questions, discussion on pros and cons of the solution, and hearing the other participants experience with the problem.
 * **AV Needs:** Projector/Screen
 * **Interest (add your name here):**
+
+### ClojureScript + React Native Apps
+* **Hosted by:** Aaron Iba
+* **Description:** There are now a few different ways to build a react-native app using ClojureScript.  We will discuss the latest techniques, tradeoffs, and share experience reports.  I can share how I'm using `react-native-figwheel-bridge` to do REPL-driven development of a react-native app.
+* **AV Neeeds:** Projector/Screen
+* **Interest (add your name here):**
