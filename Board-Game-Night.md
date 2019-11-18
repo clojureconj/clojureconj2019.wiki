@@ -20,7 +20,7 @@ This wiki page is for suggestions for [Clojure/conj 2019](http://2019.clojure-co
 ## AuZtralia
 * **Hosted by:** Rich Hickey
 * **Player Count:** 4
-* **Description:** [AuZtralia](https://boardgamegeek.com/image/4144485/auztralia) Rails, Cthulhu, zombies, farming, military - we will be playing co-op. [How to play video](https://www.youtube.com/watch?v=kEVIO8D8fTc), [Teach and play through video] (https://www.youtube.com/watch?v=0KjFwedH3Qk)
+* **Description:** [AuZtralia](https://boardgamegeek.com/image/4144485/auztralia) Rails, Cthulhu, zombies, farming, military - we will be playing co-op. [How to play video](https://www.youtube.com/watch?v=kEVIO8D8fTc), and [Teach and play through video] (https://www.youtube.com/watch?v=0KjFwedH3Qk)
 * **Interest:** 
 
 ## Spirit Island
