@@ -10,14 +10,14 @@ This wiki page is for suggestions for [Clojure/conj 2019](http://2019.clojure-co
 * See a game on our list you want to teach? Sign up and we'll make sure the game is there for you.
 * And feel free to bring a game!
 
-### Game Template (Copy and Fill In)
+## Game Template (Copy and Fill In)
 
 * **Hosted by:** 
 * **Player Count:** 
 * **Description:** (boardgamegeek.com link please)
 * **Interest:** 
 
-### AuZtralia
+## AuZtralia
 * **Hosted by:** Rich Hickey
 * **Player Count:** 4
 * **Description:** [AuZtralia](https://boardgamegeek.com/image/4144485/auztralia) Rails, Cthulhu, zombies, farming, military - we will be playing co-op
@@ -29,7 +29,7 @@ This wiki page is for suggestions for [Clojure/conj 2019](http://2019.clojure-co
 * **Description:** [Spirit Island](https://boardgamegeek.com/boardgame/162886/spirit-island) Co-op, save the island from the colonizers. Please sign up only if you have played before or have time to read the rulebook, as we discovered last year it takes too long to both teach and play. If not enough sign up, I will dump this entry and host a different game.
 * **Interest:** 
 
-### Wingspan
+## Wingspan
 * **Hosted by:** Alex Miller (fair warning, I've only played it a couple times!)
 * **Player Count:** up to 5
 * **Description:** [Wingspan](https://boardgamegeek.com/boardgame/266192/wingspan) Birds! Build your flock...
