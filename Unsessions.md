@@ -1,3 +1,5 @@
+## The schedule has now been set - please contact events@cognitect.com for any changes.
+
 This wiki page is for Clojure/conj 2019 "Unsessions". Unsessions give you the opportunity to propose your own discussion topics and find others with similar interests. We'll have several rooms available at the conference hotel on the night of Thursday, Nov 21.
 
 * When: Thursday, Nov 21, 7:00-10:00 pm (1-hour slots)
@@ -5,18 +7,11 @@ This wiki page is for Clojure/conj 2019 "Unsessions". Unsessions give you the op
 * Equipment: Projectors and screens will be available in most rooms - please indicate if you need a projector or have other needs
 * Add proposal or interest by: Friday, Nov 15th
 
----
-
-## Proposal Template
-
-Copy this template to the proposals section below to propose a talk...
-
-### TITLE TODO
-
-* **Hosted by:** TODO
-* **Description:** TODO
-* **AV Neeeds:** TODO
-* **Interest:** LEAVE BLANK
+| Time | Junior Ballroom B-C | Junior Ballroom A | Green Room (no AV) |
+|--:|:--:|:--:|:--:|
+|7:00 pm| [Micro services interaction verification](#contract-based-micro-services-interaction-verification-with-clojure) | [Tupelo Forest](#zippers-and-lenses-and-postwalk-oh-my--processing-tree-like-data-with-tupelo-forest) | _Open_ |
+|8:00 pm| [Graal & Command-Line Tooling](#clojure-at-the-shell-graal--command-line-tooling) | [Toccata](#update-on-toccata) | _Open_ |
+|9:00 pm| [React Native Apps](#clojurescript--react-native-apps) | [zprint](#formatting-clojurescript-source-and-data-with-zprint) | [Tending the Orchard](#tending-the-orchard) |
 
 ## Proposals
 
