@@ -7,7 +7,7 @@ This wiki page is for Clojure/conj 2019 "Unsessions". Unsessions give you the op
 * Equipment: Projectors and screens will be available in most rooms - please indicate if you need a projector or have other needs
 * Add proposal or interest by: Friday, Nov 15th
 
-| Time | Ballroom A-B | Ballroom B-C |  |
+| Time | Ballroom A-B | Ballroom B-C | TBD |
 |--:|:--:|:--:|:--:|
 |7:00 pm| [Micro services interaction verification](#contract-based-micro-services-interaction-verification-with-clojure) | [Tupelo Forest](#zippers-and-lenses-and-postwalk-oh-my--processing-tree-like-data-with-tupelo-forest) | _Open_ |
 |8:00 pm| [Graal & Command-Line Tooling](#clojure-at-the-shell-graal--command-line-tooling) | [Toccata](#update-on-toccata) | _Open_ |
