@@ -76,3 +76,10 @@ Copy this template to the proposals section below to propose a talk...
 * **Description:** Talk about your favorite Clojure-like language that compiles to native executable. I'll show off some of the progress in Toccata (like running in the browser, type inference, etc) and discuss what I have planned for next steps.
 * **AV Neeeds:** Projector/Screen
 * **Interest:** 
+
+### Tending the Orchard
+
+* **Hosted by:** Evan Niessen-Derry (@futuro)
+* **Description:** Let's find some bugs in Orchard projects (cider, etc) and move the needle on them!
+* **AV Neeeds:** Projector/screen
+* **Interest:**
