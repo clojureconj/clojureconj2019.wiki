@@ -69,3 +69,10 @@ Copy this template to the proposals section below to propose a talk...
 * **Description:** There are now a few different ways to build a react-native app using ClojureScript.  We will discuss the latest techniques, tradeoffs, and share experience reports.  I can share how I'm using `react-native-figwheel-bridge` to do REPL-driven development of a react-native app.
 * **AV Neeeds:** Projector/Screen
 * **Interest (add your name here):**
+
+### Update on Toccata
+
+* **Hosted by:** Jim Duey
+* **Description:** Talk about your favorite Clojure-like language that compiles to native executable. I'll show off some of the progress in Toccata (like running in the browser, type inference, etc) and discuss what I have planned for next steps.
+* **AV Neeeds:** Projector/Screen
+* **Interest:** 
