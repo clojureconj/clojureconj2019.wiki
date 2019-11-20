@@ -41,4 +41,4 @@ This wiki page is for suggestions for [Clojure/conj 2019](http://2019.clojure-co
 * **Hosted by:** Mark Bastian
 * **Player Count:** 6-8
 * **Description:** [Decrypto](https://www.boardgamegeek.com/boardgame/225694/decrypto). This is a party game along the lines of Codenames in which an "Encryptor" tries to send secret codes to their team members. I will be explaining the rules but I highly recommend watching this [3 minute summary](https://youtu.be/ILaiq_oyHxk) beforehand or even this [12 minute](https://youtu.be/2DBg7Z2-pQ4) video if you have time.
-* **Interest:** Kay Percival, Nick Wright, Darren Fix, David Iba
+* **Interest:** Kay Percival, Nick Wright, Darren Fix, David Iba, Andrew Gwozdz, Aaron Iba
