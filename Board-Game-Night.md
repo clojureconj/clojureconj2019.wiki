@@ -34,7 +34,7 @@ This wiki page is for suggestions for [Clojure/conj 2019](http://2019.clojure-co
 * **Hosted by:** Alex Miller (fair warning, I've only played it a couple times!)
 * **Player Count:** up to 5
 * **Description:** [Wingspan](https://boardgamegeek.com/boardgame/266192/wingspan) Birds! Build your flock...
-* **Interest:** Robert Schanafelt, Tiago Luchini, Stella Clemens, Stephen Cagle
+* **Interest:** Robert Schanafelt, Tiago Luchini, Stella Clemens, Stephen Cagle, Abdullah Badahdah
 
 ## Decrypto
 
