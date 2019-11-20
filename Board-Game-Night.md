@@ -49,3 +49,10 @@ This wiki page is for suggestions for [Clojure/conj 2019](http://2019.clojure-co
 * **Player Count:** 4
 * **Description:** [Call to Adventure](https://boardgamegeek.com/boardgame/238992/call-adventure). Call to Adventure features a unique "rune rolling" system for resolving challenges, a point-based system that encourages storytelling, and over 150 unique cards. Players begin each game with an origin card that provides their backstory as well as two "starter" abilities. Each round they may either acquire trait cards from the board or face a challenge. Challenges each have two possible paths a player can choose from.
 * **Interest:** 
+
+## Terraforming Mars
+
+* **Hosted by:** Steven Lombardi (tentatively, it's the only one I recognized on the list)
+* **Player Count:** 1 - 5
+* **Description:** [Terraforming Mars](https://boardgamegeek.com/boardgame/167791/terraforming-mars). A game of economic strategy. 
+* **Interest:** 
