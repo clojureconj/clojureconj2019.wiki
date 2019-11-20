@@ -42,3 +42,10 @@ This wiki page is for suggestions for [Clojure/conj 2019](http://2019.clojure-co
 * **Player Count:** 6-8
 * **Description:** [Decrypto](https://www.boardgamegeek.com/boardgame/225694/decrypto). This is a party game along the lines of Codenames in which an "Encryptor" tries to send secret codes to their team members. I will be explaining the rules but I highly recommend watching this [3 minute summary](https://youtu.be/ILaiq_oyHxk) beforehand or even this [12 minute](https://youtu.be/2DBg7Z2-pQ4) video if you have time.
 * **Interest:** Kay Percival, Nick Wright, Darren Fix, David Iba, Andrew Gwozdz, Aaron Iba
+
+## Call to Adventure
+
+* **Hosted by:** Jaret Binford
+* **Player Count:** 4
+* **Description:** [Call to Adventure](https://boardgamegeek.com/boardgame/238992/call-adventure). Call to Adventure features a unique "rune rolling" system for resolving challenges, a point-based system that encourages storytelling, and over 150 unique cards. Players begin each game with an origin card that provides their backstory as well as two "starter" abilities. Each round they may either acquire trait cards from the board or face a challenge. Challenges each have two possible paths a player can choose from.
+* **Interest:** 
