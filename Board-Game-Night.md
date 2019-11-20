@@ -21,7 +21,7 @@ This wiki page is for suggestions for [Clojure/conj 2019](http://2019.clojure-co
 * **Hosted by:** Rich Hickey
 * **Player Count:** 4
 * **Description:** [AuZtralia](https://boardgamegeek.com/boardgame/231581/auztralia) Rails, Cthulhu, zombies, farming, military - we will be playing co-op. [How to play video](https://www.youtube.com/watch?v=kEVIO8D8fTc), and [Teach and play through video](https://www.youtube.com/watch?v=0KjFwedH3Qk)
-* **Interest:** Ikuru Kyogoku, Robin Kageyama, Nick Wright
+* **Interest:** Ikuru Kyogoku, Robin Kageyama, Nick Wright, Ram Tripathi
 
 ## Spirit Island
 * **Hosted by:** Stuart Halloway
