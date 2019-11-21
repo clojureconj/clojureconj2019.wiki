@@ -63,7 +63,7 @@ This wiki page is for Clojure/conj 2019 "Unsessions". Unsessions give you the op
 * **Hosted by:** Aaron Iba
 * **Description:** There are now a few different ways to build a react-native app using ClojureScript.  We will discuss the latest techniques, tradeoffs, and share experience reports.  I can share how I'm using `react-native-figwheel-bridge` to do REPL-driven development of a react-native app.
 * **AV Neeeds:** Projector/Screen
-* **Interest (add your name here):**
+* **Interest (add your name here): Gene Kim **
 
 ### Update on Toccata
 
